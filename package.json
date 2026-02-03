@@ -1,0 +1,21 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "This repository contains the code and configuration for the personal and business management dashboard for Janartan Thamo. The dashboard will provide an overview of ongoing projects, tasks, and progress, integrating with various tools and services for seamless management.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FC25CODE/dashboard_project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/FC25CODE/dashboard_project/issues"
+  },
+  "homepage": "https://github.com/FC25CODE/dashboard_project#readme"
+}
